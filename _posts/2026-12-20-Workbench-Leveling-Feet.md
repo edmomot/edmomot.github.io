@@ -1,5 +1,3 @@
-# Workbench leveling feet
-
 I built a woodworking workbench that needed to be heavy, stable, and mobile. Stability and mobility are at odds with each other. The solution is adjustable leveling feet, but I couldn't find an existing product I liked, so I made my own.
 
 I don't want to bend over and twist a little knob under the leg every time. I should be able to kick a lever with my foot and be done in two seconds. The workbench moves constantly, and the garage floor is nowhere near level.
