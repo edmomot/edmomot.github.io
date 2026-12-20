@@ -62,3 +62,7 @@ I printed in wood grain filament, mostly because I ran out of black.
 The final solution works exactly how I want it. I move the workbench, lower it off the flip-down casters, find the wobbling corner, kick the leveling feet 2-3 times, and move on.
 
 The only problem I have is that there isn't enough clearance between the flip down casters and the leveling feet arms, and the casters can get slightly stuck if everything misaligns perfectly. I could fix this by adding a spacer board to move the casters out further.
+
+Model is available to download here:
+https://www.printables.com/model/1968224-workbench-leveling-feet
+
