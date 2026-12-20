@@ -12,7 +12,7 @@ Second design constraint was stability. Hand planing, chiseling, and sawing are 
 
 Third: mobility. Occasionally, I like to fit a car in the garage between projects, so the workbench has to move over.
 
-Before this project, I used some flip-down casters on my table saw with a crossbar to connect them. This worked out great, so I wanted the same solution for the bench. The casters attach to the side of the legs, leaving some clearance directly on the bottom of the legs. I could use this for leveling feet.
+Before this project, [I used some flip-down casters on my table saw with a crossbar to connect them](https://edmomot.github.io/caster-wheels-added-to-sawstop-contractor/). This worked out great, so I wanted the same solution for the bench. The casters attach to the side of the legs, leaving some clearance directly on the bottom of the legs. I could use this for leveling feet.
 
 I needed a very wide, 2-3" bolt that wouldn't wobble, with a steep thread pitch to reduce turns. The leveling feet available for purchase are quarter-inch bolts with a shallow thread pitch, which would be hard to reach, take forever to adjust, and would wobble anyway. 3D printed threads aren't the best, but they felt like the right tool here.
 
