@@ -50,7 +50,7 @@ The main obvious problem was that the snap fit tabs were nowhere near strong eno
 
 ![Finished design](/images/workbench-leveling-feet/final printed.jpg)
 
-The whole thing had three pieces: top inner thread mounted to the workbench, outer thread with lever arms to kick, and a sacrificial bottom plate that kept the lever arms off the ground. Leftover crubber made the bench less likely to slide, which could be a problem with bare plastic.
+The whole thing has three pieces: top inner thread mounted to the workbench, outer thread with lever arms to kick, and a sacrificial bottom plate that kept the lever arms off the ground. Leftover crubber makes the bench less likely to slide, which could be a problem with bare plastic.
 
 I printed in wood grain filament, mostly because I ran out of black.
 
