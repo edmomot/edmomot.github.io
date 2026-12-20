@@ -22,9 +22,13 @@ The idea formed in my head, centered around a star shaped outer ring that had en
 
 I started playing with a design in 3D modeling software, taking an extra step to build an assembly to check thread clearance and travel distance with cross sections. This produced a first printed version that mostly worked, and only needed some fine tuning.
 
-I had some leftover crubber from the vise, so I glued them with rubber cement on the sacrificial bottom plate to reduce sliding.
+## 3D model cross section
+
+![Prototype disassembled](/images/workbench-leveling-feet/3d model cross section screenshot.png)
 
 ## Disassembled
+
+I had some leftover crubber from the vise, so I glued them with rubber cement on the sacrificial bottom plate to reduce sliding.
 
 ![Prototype disassembled](/images/workbench-leveling-feet/protoype disassembled.jpg)
 
