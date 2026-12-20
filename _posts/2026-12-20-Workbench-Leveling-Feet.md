@@ -59,6 +59,7 @@ The whole thing has three pieces: top inner thread mounted to the workbench, out
 I printed in wood grain filament, mostly because I ran out of black.
 
 ![Prototype mounted extended](/images/workbench-leveling-feet/final on flip down casters closeup.jpg)
+
 ![Prototype mounted extended](/images/workbench-leveling-feet/final on flip down casters overall.jpg)
 
 The final solution works exactly how I want it. I move the workbench, lower it off the flip-down casters, find the wobbling corner, kick the leveling feet 2-3 times, and move on.
